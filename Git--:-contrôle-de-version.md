@@ -1,9 +1,3 @@
-Ceci est une liste de ressources (tutoriels, guides, manuels, ...) disponibles en ligne afin de vous permettre d'acquérir les compétences utiles au développement d'un site web.
-
-# Outils de développement
-
-## Git
-
 C'est l'outil de base du développeur collaboratif ! Git est un *système de contrôle de version* (en anglais *version control system* ou VCS). Il permet à plusieurs développeurs de travailler *en même temps* sur un projet et de maintenir un historique des modifications apportées (ajout, modification ou suppression de fichiers).
 
 ### Git, à quoi ça sert ? Une petite étude de cas
