@@ -1,0 +1,1 @@
+Voici une liste de ressources (tutoriels, guides, manuels, ...) disponibles en ligne afin de vous permettre d'acquérir les compétences utiles au développement d'un site web.
