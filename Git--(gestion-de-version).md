@@ -1,4 +1,4 @@
-C'est l'outil de base du développeur collaboratif ! 👍 Git est un *système de contrôle de version* (en anglais *version control system* ou VCS). Il permet à plusieurs développeurs de travailler *en même temps* sur un projet et de maintenir un historique des modifications apportées (ajout, modification ou suppression de fichiers) ! 🎉
+C'est l'outil de base du développeur collaboratif ! 👍 Git est un **système de contrôle de version** (en anglais *version control system* ou VCS). Il permet à plusieurs développeurs de travailler *en même temps* sur un projet et de maintenir un historique des modifications apportées (ajout, modification ou suppression de fichiers) ! 🎉
 
 ### Git, à quoi ça sert ?
 
@@ -11,10 +11,9 @@ Git se révèle utile pour :
 
 ## Comment utiliser Git ?
 
-Git est principalement utilisé par la ligne de commande (Terminal sous Linux ou macOS, cmd ou PowerShell sous Windows). Si vous ne savez pas comment utiliser cet outil… vous allez apprendre ! :) Il existe cependant des interfaces graphiques. Je ne suis pas fan mais c'est à vous de voir !
+Git est principalement utilisé par la ligne de commande (Terminal sous Linux ou macOS, cmd ou PowerShell sous Windows). Si vous ne savez pas comment utiliser cet outil, je vous conseille de vous y initier. Il existe cependant des interfaces graphiques pour utiliser Git sans avoir à utiliser la ligne de commande... À vous de voir ! L'important est que vous utilisiez Git correctement. 😄
 
-Pour tirer pleinement profit des possibilités de Git (hint : partager votre code par la magie des internets !), il vous faut avoir un compte sur un hébergeur Git tel que GitHub. Créez donc votre compte sur GitHub si ce n'est pas encore fait :
-https://www.github.com
+Pour tirer pleinement profit des possibilités de Git (hint : partager votre code par la magie des internets !), il vous faut avoir un compte sur un hébergeur Git tel que GitHub. Créez donc votre compte sur GitHub si ce n'est pas encore fait.
 
 ## Ressources en ligne
 
