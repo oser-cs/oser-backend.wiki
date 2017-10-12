@@ -8,4 +8,4 @@ Vous trouverez ici les ressources vous permettant de participer au développemen
 
 ### Ressources d'apprentissage
 
-[Git (gestion de version)]https://github.com/oser-cs/website/wiki/Git--(gestion-de-version)
+[Git (gestion de version)](https://github.com/oser-cs/website/wiki/Git--(gestion-de-version))
