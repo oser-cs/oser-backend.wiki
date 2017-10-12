@@ -19,7 +19,15 @@ Pour tirer pleinement profit des possibilités de Git (hint : partager votre cod
 
 Le système Git, bien que très puissant, n'est pas très intuitif au premier abord. Voici quelques ressources pour vous aider dans votre apprentissage.
 
-Le [tutoriel d'OpenClassrooms](https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git) vous explique pas à pas les bases de Git, et même un peu plus. Vous y apprendrez comment installer et configurer Git, comment créer un repo ou cloner un repo distant, comment ajouter des commits à votre historique, comment annuler des commits, comment récupérer les nouveautés du repo distant et y ajouter les vôtres, comment travailler avec les branches et même d'autres opérations plus avancées.
+Le [tutoriel d'OpenClassrooms](https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git) vous explique pas à pas les bases de Git, et même un peu plus. Vous y apprendrez comment :
+
+- installer et configurer Git ;
+- créer un repo ou cloner un repo distant ;
+- ajouter des commits à votre historique ;
+- annuler des commits ;
+- récupérer les nouveautés du repo distant et y ajouter les vôtres ;
+- travailler avec les branches ;
+- et d'autres opérations plus avancées si vous le souhaitez.
 
 [Git - petit guide](http://rogerdudler.github.io/git-guide/index.fr.html) : Un mini-guide (*labelisé "No deep shit"*) qui liste les principales fonctionnalités de Git. Vous pouvez vous en servir comme mémo.
 
