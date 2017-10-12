@@ -6,7 +6,7 @@ Git se révèle utile pour :
 
 - 📖 Maintenir un historique des modifications apportées à votre projet ;
 - 🌐 Mettre en ligne vos modifications pour qu'elles soient accessibles à tous, et réciproquement récupérer les modifications faites par d'autres développeurs ;
-- 👥 Collaborer à plusieurs sur un projet ;
+- 👥 Collaborer à plusieurs sur un projet impliquant du code source ;
 - 🕐 Récupérer une ancienne version de votre projet ou de certains fichiers grâce à l'historique.
 
 ## Comment utiliser Git ?
