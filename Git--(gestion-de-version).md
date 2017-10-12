@@ -16,16 +16,10 @@ Git est principalement utilisé par la ligne de commande (Terminal sous Linux ou
 Pour tirer pleinement profit des possibilités de Git (hint : partager votre code par la magie des internets !), il vous faut avoir un compte sur un hébergeur Git tel que GitHub. Créez donc votre compte sur GitHub si ce n'est pas encore fait :
 https://www.github.com
 
-## Le Git pratique
-
-D'un point de vue conceptuel, Git vous permet de maintenir un graphe d'instantanés de votre projet, un peu comme un système de checkpoints dans un jeu vidéo. Ces instantanés (appelés "commits" dans le vocabulaire Git) sont organisés en séries appelées *branches*. Une branche n'est rien d'autre qu'une suite de commits mis les uns derrière les autres.
-
-**Recommandation** : utiliser le système de branche pour travailler sur des fonctionnalités séparées ou indépendantes. Par exemple, si vous développez une fonctionnalité consistant à afficher un flux de tweets sur la page d'accueil d'un site, vous pourriez (devriez ?) le faire dans une branche appelée `home-tweets`.
-
 ## Ressources en ligne
 
-Le [tutoriel de SitePoint](https://www.sitepoint.com/git-for-beginners/) qui vous explique les bases de Git, et notamment comment 
+Le [tutoriel d'OpenClassrooms](https://openclassrooms.com/courses/gerez-vos-codes-source-avec-git) vous explique pas à pas les bases de Git, et notamment comment installer et configurer Git, créer un repo et réaliser les opérations basiques (`add`, `commit`, `push`), et même quelques opérations plus avancées.
 
-[Git - petit guide](http://rogerdudler.github.io/git-guide/index.fr.html) : Un mini-guide (labelisé "No deep shit" ^^) qui liste les principales fonctionnalités de Git.
+[Git - petit guide](http://rogerdudler.github.io/git-guide/index.fr.html) : Un mini-guide (*labelisé "No deep shit"*) qui liste les principales fonctionnalités de Git. Vous pouvez vous en servir comme mémo.
 
-[The Git Parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html) : un article qui vous explique le *pourquoi* de Git au travers d'une mise en situation.
+[The Git Parable](http://tom.preston-werner.com/2009/05/19/the-git-parable.html) : un article qui vous explique le *pourquoi* de Git en construisant un système de contrôle de version de zéro grâce à une mise en situation. Pour ceux qui veulent comprendre les ressorts intérieurs de Git. :wink:
