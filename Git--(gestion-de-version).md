@@ -1,3 +1,10 @@
+## Table des matières
+
+- [Qu'est-ce que Git ?](#quest-ce-que-git-)
+- [Ressources en lignes](#ressources-en-ligne)
+
+## Qu'est-ce que Git ?
+
 C'est l'outil de base du développeur collaboratif ! 👍 Git est un **système de contrôle de version** (en anglais *version control system* ou VCS). Il permet à des développeurs de travailler ensemble sur des projets et grâce à un historique des diverses modifications apportées aux fichiers du projet.
 
 ### Git, à quoi ça sert ?
@@ -9,7 +16,7 @@ Git se révèle utile pour :
 - 👥  Collaborer à plusieurs sur un projet impliquant du code source ;
 - 🕐  Récupérer une ancienne version de votre projet ou de certains fichiers grâce à l'historique.
 
-## Comment utiliser Git ?
+### Comment utiliser Git ?
 
 Git est principalement utilisé par la ligne de commande (Terminal sous Linux ou macOS, cmd ou PowerShell sous Windows). Si vous ne savez pas comment utiliser cet outil, on conseille de vous y initier. Il existe cependant des interfaces graphiques pour utiliser Git sans avoir à utiliser la ligne de commande... À vous de voir ! L'important est que vous utilisiez Git correctement. 😄
 
