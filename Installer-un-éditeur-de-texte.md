@@ -8,7 +8,7 @@ Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un �
 
 Atom un éditeur de texte open source développé par les équipes de GitHub. Il est "pensé pour les besoins du développeur du 21ème siècle". Atom est flexible, hautement personnalisable et disponible pour Windows, macOS et Linux. C'est un éditeur assez récent mais il y a déjà pléthore de packages et de plugins disponibles, souvent de très bonne qualité, afin de vous permettre de programmer toujours plus efficacement !
 
-![Aperçu d'Atom](/media/wiki/installer-editeur/atom-preview.png?raw=true)
+![Aperçu d'Atom](media/wiki/installer-editeur/atom-preview.png)
 
 ## Installer Atom
 
@@ -38,7 +38,7 @@ Ces packages peuvent être déjà intégrés à Atom, mais je les indique tout d
 
 - [autocomplete-python](https://atom.io/packages/autocomplete-python) : des autocomplétions pour Python
 - [atom-django-templates](https://github.com/benjohnson/atom-django-templates) : ajoute le support du langage de templates de Django, avec des autocomplétions bien pratiques !
-- [linter-flake8](https://github.com/AtomLinter/linter-flake8) : la version pour Python du linter de base (voir §Général). Avec ce package, les erreurs de syntaxe Python s'affiche directement dans l'éditeur, sans avoir besoin d'exécuter le code ! 🎉 Comme indiqué dans la documentation du package, `linter-flake8` suppose que vous ayez installé le package Python `flake8` (avec `pip` : `pip install flake8`). Évidemment, vous devez avoir installé le package Linter pour que celui-ci fonctionne.
+- [linter-flake8](https://github.com/AtomLinter/linter-flake8) : la version pour Python du linter de base (voir [Général](#général)). Avec ce package, les erreurs de syntaxe Python s'affiche directement dans l'éditeur, sans avoir besoin d'exécuter le code ! 🎉 Comme indiqué dans la documentation du package, `linter-flake8` suppose que vous ayez installé le package Python `flake8` (avec `pip` : `pip install flake8`). Évidemment, vous devez avoir installé le package Linter pour que celui-ci fonctionne.
 - [python-autopep8](https://github.com/markbaas/atom-python-autopep8) : ce package formate automatiquement votre code afin qu'il respecte les conventions [PEP8](https://www.python.org/dev/peps/pep-0008/). En activant l'option "Format On Save" du package, vous pouvez rendre votre code plus "PEP8-compliant" en un clin d'œil ! Il suppose que vous ayez installé le package Python `autopep8` (avec `pip` : `pip install autopep8`).
 
 ### Pour le développement web (HTML/CSS/JS)
@@ -55,4 +55,4 @@ Pour cela, ouvrez les préférences Atom et allez dans l'onglet Themes. Vous y t
 
 Personnellement, j'utilise le thème de base [One Dark](https://atom.io/themes/one-dark-ui) et la coloration [GruvBox Plus](https://atom.io/themes/gruvbox-plus-syntax).
 
-![Aperçu One Dark + GruvBoxPlus](/media/wiki/installer-editeur/onedark-gruvboxplus.png?raw=true)
+![Aperçu One Dark + GruvBoxPlus](media/wiki/installer-editeur/onedark-gruvboxplus.png)
