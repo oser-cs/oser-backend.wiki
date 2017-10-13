@@ -17,7 +17,11 @@ Atom un éditeur de texte open source développé par les équipes de GitHub. Il
 
 ## Intégration de Git
 
-Atom inclut par défaut des packages vous permettant d'intégrer Git à l'éditeur. Par exemple, le package [git-diff](https://atom.io/packages/git-diff) vous indique en temps réel l'état de votre repo local, en affichant les lignes ajoutées, modifiées ou supprimées dans la gouttière de l'éditeur. Le package [github](https://atom.io/packages/github) ajoute une interface vers GitHub pour gérer vos Pull Requests directement dans Atom.
+Atom inclut par défaut des packages vous permettant d'intégrer Git à l'éditeur. Par exemple, le package [git-diff](https://atom.io/packages/git-diff) vous indique en temps réel l'état de votre repo local, en affichant les lignes ajoutées, modifiées ou supprimées dans la gouttière de l'éditeur. Le package [github](https://atom.io/packages/github) ajoute une interface vers GitHub pour gérer vos Pull Requests directement dans Atom. Tous ces packages sont activés par défaut et vous n'avez normalement pas trop à vous en soucier. Voici un aperçu de ce que ça donne concrètement :
+
+[Aperçu Git Diff](media/git-diff-preview.png)
+
+Sur cet exemple, le fichier `collections.lua` a été modifié, il apparaît donc en orange dans la `tree-view`. Les lignes 64 à 77 ont été ajoutées, la gouttière est donc verte à cet endroit. Les lignes 79 et 80 ont été modifiées, la gouttière est donc orange à cet endroit.
 
 ## Les packages utiles
 
