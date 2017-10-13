@@ -8,7 +8,7 @@ Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un �
 
 Atom un éditeur de texte open source développé par les équipes de GitHub. Il est "pensé pour les besoins du développeur du 21ème siècle". Atom est flexible, hautement personnalisable et disponible pour Windows, macOS et Linux. C'est un éditeur assez récent mais il y a déjà pléthore de packages et de plugins disponibles, souvent de très bonne qualité, afin de vous permettre de programmer toujours plus efficacement !
 
-![Aperçu d'Atom](https://i.github-camo.com/74ab6e10d2ee7f653156773afa9d7becd47139b3/687474703a2f2f692e696d6775722e636f6d2f636f4f6c426e372e6769663f31)
+![Aperçu d'Atom](/media/wiki/installer-editeur/atom-preview.png?raw=true)
 
 ## Installer Atom
 
@@ -55,4 +55,4 @@ Pour cela, ouvrez les préférences Atom et allez dans l'onglet Themes. Vous y t
 
 Personnellement, j'utilise le thème de base [One Dark](https://atom.io/themes/one-dark-ui) et la coloration [GruvBox Plus](https://atom.io/themes/gruvbox-plus-syntax).
 
-![Aperçu One Dark + GruvBoxPlus](media/wiki/installer-editeur/onedark-gruvboxplus.png)
+![Aperçu One Dark + GruvBoxPlus](/media/wiki/installer-editeur/onedark-gruvboxplus.png?raw=true)
