@@ -26,11 +26,13 @@ Vous pouvez maintenant faire vos modifications comme bon vous semble, créer des
 
 GitHub ne disposant pas de fonctionnalité de Pull Request pour les Wikis, vous ne pouvez envoyer vos modifications au dépôt distant que si vous avez accès au dépôt `oser-website` en push. C'est le cas si vous êtes propriétaire, administrateur ou membre de l'équipe `website`.
 
-## Markdown
+## Trucs et astuces
+
+### Markdown
 
 Les pages du Wiki sont écrites dans des fichiers `.md` (Markdown). Si vous ne connaissez pas Markdown ou avez besoin de vous rafraîchir la mémoire, jetez un oeil au [guide GitHub sur Markdown](https://guides.github.com/features/mastering-markdown/) qui vous explique les bases de Markdown en 3 minutes top chrono !
 
-## Ajouter des images
+### Ajouter des images
 
 Pour illustrer vos pages, vous pourriez avoir envie d'ajouter des images. Sur le dépôt, un dossier spécial `media/` existe pour cela. Mettez-y vos images et référencez-les dans les pages grâce à un lien relatif.
 
