@@ -10,6 +10,6 @@ Vous trouverez ici les ressources vous permettant de participer au développemen
 
 ## Ressources d'apprentissage
 
-[Git (gestion de version)](Git--(gestion-de-version))
+[Git (gestion de version)](Git)
 
 [Installer un éditeur de texte](Installer-un-éditeur-de-texte)
