@@ -1,6 +1,4 @@
-# Installer un éditeur de texte
-
-Auteur : Florimond Manca
+Auteur : @florimondmanca
 
 Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un éditeur de texte. Oubliez le Notepad ou TextEdit, et laissez-moi vous présenter mon éditeur préféré : Atom !
 
