@@ -21,7 +21,7 @@ Atom inclut par défaut des packages vous permettant d'intégrer Git à l'édite
 
 ![Aperçu Git Diff](media/git-diff-preview.png)
 
-Sur cet exemple, le fichier `collections.lua` a été modifié, il apparaît donc en orange dans la `tree-view`. Les lignes 64 à 77 ont été ajoutées, la gouttière est donc verte à cet endroit. Les lignes 79 et 80 ont été modifiées, la gouttière est donc orange à cet endroit.
+Sur cet exemple, le fichier `collections.lua` a été modifié, il apparaît donc en orange dans la `tree-view` ainsi que ses répertoires parents. Les lignes 64 à 77 ont été ajoutées, la gouttière est donc verte à cet endroit. Les lignes 79 et 80 ont été modifiées, la gouttière est donc orange à cet endroit.
 
 ## Les packages utiles
 
