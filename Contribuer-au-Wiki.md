@@ -2,10 +2,10 @@ Vous souhaitez apporter des changements et améliorations au Wiki ? Superbe ! Vo
 
 ## Table des matières
 
-- Markdown
-- Modifier les pages du Wiki
-- La navigation
-- Trucs et astuces
+- [Markdown](#markdown)
+- [Modifier les pages du Wiki](#modifier-les-pages-du-wiki)
+- [La navigation](#la-navigation)
+- [Trucs et astuces](#trucs-et-astuces)
 
 ## Markdown
 
