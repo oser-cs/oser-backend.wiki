@@ -8,7 +8,7 @@ Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un �
 
 Atom un éditeur de texte open source développé par les équipes de GitHub. Il est "pensé pour les besoins du développeur du 21ème siècle". Atom est flexible, hautement personnalisable et disponible pour Windows, macOS et Linux. C'est un éditeur assez récent mais il y a déjà pléthore de packages et de plugins disponibles, souvent de très bonne qualité, afin de vous permettre de programmer toujours plus efficacement !
 
-![Aperçu d'Atom](media/wiki/installer-editeur/atom-preview.png)
+![Aperçu d'Atom](media/wiki/intaller-editeur/atom-preview.png)
 
 ## Installer Atom
 
