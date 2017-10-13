@@ -9,7 +9,7 @@ Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un �
 - [Installer des packages](#installer-des-packages)
 - [Intégration de Git](#intégration-de-git)
 - [Quelques packages utiles](#quelques-packages-utiles)
-- [Personnalisez Atom](#personnalisez-atom)
+- [Personnaliser Atom](#personnaliser-atom)
 
 ## Qu'est-ce qu'Atom ?
 
@@ -71,7 +71,7 @@ Quand vous installez Atom, un certain nombre de packages sont disponibles. Voici
 - [Color picker](https://atom.io/packages/color-picker) : dans le même genre, ce package vous permet de sélectionner une couleur et inclut un nuancier intégré ! Cliquez droit sur un texte comme `rgb(126, 145, 233` et choisissez "Color Picker" pour afficher le nuancier.
 - [atom-django-templates](https://github.com/benjohnson/atom-django-templates) : ajoute le support du langage de templates de Django, avec des autocomplétions bien pratiques !
 
-## Personnalisez Atom
+## Personnaliser Atom
 
 Vous pouvez personnaliser l'apparence d'Atom en installant des thèmes (qui gèrent l'apparence globale de l'interface) et des colorations syntaxiques (qui colorent le code pour le rendre plus lisible).
 
