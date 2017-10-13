@@ -9,3 +9,5 @@ Vous trouverez ici les ressources vous permettant de participer au développemen
 ## Ressources d'apprentissage
 
 [Git (gestion de version)](https://github.com/oser-cs/website/wiki/Git--(gestion-de-version))
+
+[Installer un éditeur de texte](https://github.com/oser-cs/oser-website/wiki/Installer-un-éditeur-de-texte)
