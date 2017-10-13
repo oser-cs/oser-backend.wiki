@@ -1,5 +1,25 @@
 Vous souhaitez apporter des changements et améliorations au Wiki ? Superbe ! Voici comment procéder.
 
+## Markdown
+
+Markdown est un langage de balisage léger, très utilisé pour la rédaction de contenu éditorial à destination du web car il propose un formatage simple, facile à apprendre et à comprendre, et est de plus aisément transposable en HTML. GitHub utilise beaucoup Markdown et notamment pour les pages des Wiki !
+
+Si vous ne connaissez pas Markdown ou avez besoin de vous rafraîchir la mémoire, jetez un oeil au [guide de GitHub sur Markdown](https://guides.github.com/features/mastering-markdown/) qui vous explique les bases de Markdown en 3 minutes chrono !
+
+## La navigation
+
+Comme vous avez pu le constater, une table des matières est disponible sur la page d'accueil et dans une barre latérale du Wiki. Celle-ci n'est pas générée automatiquement. Autrement dit : **il faut la garder à jour !** Si vous constatez un lien mort (GitHub vous proposera de créer la page si le lien est mal configuré), n'hésitez pas à faire la modification vous-même ! :wink:
+
+### Faire référence à une page
+
+Dans les pages Markdown du Wiki, on peut faire référence à une page grâce à un lien relatif au nom de la page, en convertissant les espaces du titre en tirets. Très concrètement, imaginez que vous ayez une page dont le titre est "Ma super page". Vous pouvez y faire référence de la façon suivante :
+
+```
+[Cliquez ici](Ma-super-page)
+```
+
+Notez que les accents sont également gardés dans l'URL relative. Ainsi une page appelée "Mon titre accentué" devient `Mon-titre-accentué` dans une référence.
+
 ## Modifier les pages du Wiki
 
 ### Par GitHub.com
@@ -29,10 +49,6 @@ Vous pouvez maintenant faire vos modifications comme bon vous semble, créer des
 GitHub ne disposant pas de fonctionnalité de Pull Request pour les Wikis, vous ne pouvez envoyer vos modifications au dépôt distant que si vous avez accès au dépôt `oser-website` en push. C'est le cas si vous êtes propriétaire, administrateur ou membre de l'équipe `website`.
 
 ## Trucs et astuces
-
-### Markdown
-
-Les pages du Wiki sont écrites dans des fichiers `.md` (Markdown). Si vous ne connaissez pas Markdown ou avez besoin de vous rafraîchir la mémoire, jetez un oeil au [guide GitHub sur Markdown](https://guides.github.com/features/mastering-markdown/) qui vous explique les bases de Markdown en 3 minutes top chrono !
 
 ### Ajouter des images
 
