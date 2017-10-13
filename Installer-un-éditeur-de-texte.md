@@ -1,5 +1,3 @@
-Auteur : @florimondmanca
-
 Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un éditeur de texte. Oubliez Notepad ou TextEdit et laissez-moi vous présenter mon éditeur préféré : **Atom** !
 
 > Il existe pléthore d'éditeurs de texte tels que Notepad++ (Windows), TextWrangler (macOS), Sublime Text (multi-plateforme)... On conseille Atom parce que c'est un éditeur agréable à utiliser, open source, extrêmement flexible et avec une très bonne communauté. Mais vous êtes libre de choisir et de développer votre *workflow* comme bon vous semble !
