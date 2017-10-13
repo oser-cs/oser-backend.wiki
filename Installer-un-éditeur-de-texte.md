@@ -23,9 +23,9 @@ Atom inclut par défaut des packages vous permettant d'intégrer Git à l'édite
 
 Sur cet exemple, le fichier `collections.lua` a été modifié, il apparaît donc en orange dans la `tree-view` ainsi que ses répertoires parents. Les lignes 64 à 77 ont été ajoutées, la gouttière est donc verte à cet endroit. Les lignes 79 et 80 ont été modifiées, la gouttière est donc orange à cet endroit.
 
-## Les packages utiles
+## Quelques packages utiles
 
-Quand vous installez Atom, un certain nombre de packages sont disponibles. Voici une liste d'autres packages qui peuvent vous être (très) utiles. N'hésitez pas à en suggérer d'autres !
+Quand vous installez Atom, un certain nombre de packages sont disponibles. Voici une liste d'autres packages qui peuvent vous être (très) utiles. N'hésitez pas à en suggérer ou à en ajouter d'autres ! 👍 
 
 ### Général
 
