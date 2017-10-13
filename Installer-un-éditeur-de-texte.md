@@ -4,12 +4,12 @@ Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un �
 
 ## Table des matières
 
-- Qu'est-ce qu'Atom
-- Installer Atom
-- Installer des packages
-- Intégration de Git
-- Quelques packages utiles
-- Personnalisez Atom
+- [Qu'est-ce qu'Atom ?](#quest-ce-quatom-)
+- [Installer Atom](#installer-atom)
+- [Installer des packages](#installer-des-packages)
+- [Intégration de Git](#intégration-de-git)
+- [Quelques packages utiles](#quelques-packages-utiles)
+- [Personnalisez Atom](#personnalisez-atom)
 
 ## Qu'est-ce qu'Atom ?
 
