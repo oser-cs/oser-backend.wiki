@@ -6,6 +6,8 @@ Vous souhaitez apporter des changements et améliorations au Wiki ? Superbe ! Vo
 
 La solution la plus simple consiste à passer par l'onglet Wiki du dépôt, là où vous vous situez probablement lorsque vous lisez ces lignes. Vous pouvez éditer les pages du Wiki si vous avez accès au dépôt en push (c'est le cas si vous faites partie de l'équipe `website`).
 
+En revanche, cette solution est limitée car vous ne pourrez par exemple pas ajouter d'images à vos pages (voir [Ajouter des images](#ajouter-des-images)).
+
 ### En clonant le dépôt du Wiki
 
 En réalité, Les pages du Wiki sont stockées par GitHub dans un dépôt tout-à-fait classique. Vous trouverez le lien de clonage dans la barre latérale du Wiki.
