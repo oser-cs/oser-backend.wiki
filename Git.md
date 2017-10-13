@@ -5,7 +5,7 @@
 
 ## Qu'est-ce que Git ?
 
-C'est l'outil de base du développeur collaboratif ! 👍 Git est un **système de contrôle de version** (en anglais *version control system* ou VCS). Il permet à des développeurs de travailler ensemble sur des projets et grâce à un historique des diverses modifications apportées aux fichiers du projet.
+C'est l'outil de base du développeur collaboratif ! 👍 Git est un **système de contrôle de version** (en anglais *version control system* ou VCS). Il permet à des développeurs de travailler ensemble sur des projets et de gérer les versions du projet grâce à un historique des diverses modifications apportées aux fichiers du projet.
 
 ### Git, à quoi ça sert ?
 
