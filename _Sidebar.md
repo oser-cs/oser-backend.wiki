@@ -1,9 +1,9 @@
 # Pages
 
-[Accueil](https://github.com/oser-cs/website/wiki/home)
+[Accueil](wiki/Accueil)
 
 ## Ressources d'apprentissage
 
-[Git (gestion de version)](https://github.com/oser-cs/website/wiki/Git--(gestion-de-version))
+[Git (gestion de version)](wiki/Git--(gestion-de-version))
 
-[Installer un éditeur de texte](https://github.com/oser-cs/oser-website/wiki/Installer-un-éditeur-de-texte)
+[Installer un éditeur de texte](wiki/Installer-un-éditeur-de-texte)

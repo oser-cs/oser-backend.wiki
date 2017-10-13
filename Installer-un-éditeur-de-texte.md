@@ -2,7 +2,7 @@ Auteur : @florimondmanca
 
 Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un éditeur de texte. Oubliez Notepad ou TextEdit et laissez-moi vous présenter mon éditeur préféré : **Atom** !
 
-> Il existe pléthore d'éditeurs de texte tels que Notepad++ (Windows), TextWrangler (macOS), Sublime Text (multi-plateforme)... Je vous conseille Atom parce que c'est un éditeur agréable à utiliser, open source, extrêmement flexible et avec une très bonne communauté. Mais vous êtes libre de choisir et de développer votre *workflow* comme bon vous semble !
+> Il existe pléthore d'éditeurs de texte tels que Notepad++ (Windows), TextWrangler (macOS), Sublime Text (multi-plateforme)... On conseille Atom parce que c'est un éditeur agréable à utiliser, open source, extrêmement flexible et avec une très bonne communauté. Mais vous êtes libre de choisir et de développer votre *workflow* comme bon vous semble !
 
 ## Qu'est-ce qu'Atom ?
 
@@ -26,8 +26,6 @@ Atom inclut par défaut des packages vous permettant d'intégrer Git à l'édite
 Quand vous installez Atom, un certain nombre de packages sont disponibles. Voici une liste d'autres packages qui peuvent vous être (très) utiles. N'hésitez pas à en suggérer d'autres !
 
 ### Général
-
-Ces packages peuvent être déjà intégrés à Atom, mais je les indique tout de même car ils sont vraiment pratiques.
 
 - [File icons](https://atom.io/packages/file-icons) : package tout simple qui associe une image et une couleur à chaque fichier afin de mieux les identifier dans Atom.
 - [Highlight Selected](https://atom.io/packages/highlight-selected) : il vous permet de sélectionner toutes les occurrences d'un nom dans un fichier, simplement en double-cliquant dessus !
