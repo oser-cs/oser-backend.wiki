@@ -2,6 +2,15 @@ Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un �
 
 > Il existe pléthore d'éditeurs de texte tels que Notepad++ (Windows), TextWrangler (macOS), Sublime Text (multi-plateforme)... On conseille Atom parce que c'est un éditeur agréable à utiliser, open source, extrêmement flexible et avec une très bonne communauté. Mais vous êtes libre de choisir et de développer votre *workflow* comme bon vous semble !
 
+## Table des matières
+
+- Qu'est-ce qu'Atom
+- Installer Atom
+- Installer des packages
+- Intégration de Git
+- Quelques packages utiles
+- Personnalisez Atom
+
 ## Qu'est-ce qu'Atom ?
 
 Atom un éditeur de texte open source développé par les équipes de GitHub. Il est "pensé pour les besoins du développeur du 21ème siècle". Atom est flexible, hautement personnalisable et disponible pour Windows, macOS et Linux. C'est un éditeur assez récent mais il y a déjà pléthore de packages et de plugins disponibles, souvent de très bonne qualité, afin de vous permettre de programmer toujours plus efficacement ! Et puis, l'interface a de la gueule, vous ne trouvez pas ?
@@ -15,9 +24,24 @@ Atom un éditeur de texte open source développé par les équipes de GitHub. Il
 3. Installez Atom en suivant les instructions propres à votre système d'exploitation.
 4. Enjoy ! :confetti_ball:
 
+## Installer des packages
+
+Tout l'intérêt d'Atom réside dans sa modularité. Il existe des milliers de packages que vous pouvez installer pour personnaliser l'éditeur et le rendre encore plus agréable à utiliser. Voici comment procéder pour installer un package :
+
+1. Ouvrez le panneau de préférences (`Cmd + ,` sur macOS)
+2. Allez dans l'onglet "Install"
+3. Recherchez un package grâce à la barre de recherche
+4. Installez le package qui vous intéresse.
+
+Les thèmes s'installent aussi via cet onglet "Install".
+
+Atom vous renseigne le nombre de fois qu'un package ou un thème a été installé. Même si c'est discutable, c'est souvent un indicateur de la qualité du package.
+
+Vous retrouvez les packages et les thèmes installés dans les onglets correspondants du panneau de préférences.
+
 ## Intégration de Git
 
-Atom inclut par défaut des packages vous permettant d'intégrer Git à l'éditeur. Par exemple, le package [git-diff](https://atom.io/packages/git-diff) vous indique en temps réel l'état de votre repo local, en affichant les lignes ajoutées, modifiées ou supprimées dans la gouttière de l'éditeur. Le package [github](https://atom.io/packages/github) ajoute une interface vers GitHub pour gérer vos Pull Requests directement dans Atom. Tous ces packages sont activés par défaut et vous n'avez normalement pas trop à vous en soucier. Voici un aperçu de ce que ça donne concrètement :
+Bonne nouvelle : Atom prend déjà tout en charge ! 😄 Atom inclut par défaut des packages vous permettant d'intégrer Git à l'éditeur. Par exemple, le package [git-diff](https://atom.io/packages/git-diff) vous indique en temps réel l'état de votre repo local, en affichant les lignes ajoutées, modifiées ou supprimées dans la gouttière de l'éditeur. Le package [github](https://atom.io/packages/github) ajoute une interface vers GitHub pour gérer vos Pull Requests directement dans Atom. Tous ces packages sont activés par défaut et vous n'avez normalement pas trop à vous soucier de leur configuration. Voici un aperçu de ce que ça donne concrètement :
 
 ![Aperçu Git Diff](media/git-diff-preview.png)
 
