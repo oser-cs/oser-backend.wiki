@@ -1,6 +1,6 @@
 Vous voulez programmer en Python ? Merveilleux ! Vous vous êtes peut-être déjà munis d'un [éditeur de texte](Installer-un-éditeur-de-texte) multi-fonctions, et vous pensez prêts à relever tous les défis. Laissez-moi vous présenter quelques autres composantes de la boîte à outils du développeur Python moderne.
 
-> 🆘 Si vous êtes à l'aise avec ces outils sur Windows, un peu d'aide ne serait pas de refus pour expliquer comment les installer/utiliser avec la ligne de commande Windows.
+> 🆘 Cette page a été rédigée par un habitué d'Unix. Si vous utilisez ces outils sous Windows et que vous remarquez des différences dans les instructions à suivre par rapport à Unix, n'hésitez pas à apporter votre contribution !
 
 > 💡 Si vous voulez en lire plus sur le sujet, je vous recommande vivement [The Hitchhiker's Guide to Python](http://docs.python-guide.org/en/latest/). C'est une sorte de guide qui traite d'énormément de sujets, liés à la fois directement et indirectement à Python : la structure d'un projet, le *code style*, la documentation, les tests, les frameworks et packages utiles classés par scénario d'utilisation, etc...
 
