@@ -19,23 +19,23 @@ Atom un éditeur de texte open source développé par les équipes de GitHub. Il
 
 ## Installer Atom
 
-1. Allez sur le site d'Atom : https://atom.io
-2. Téléchargez Atom
-3. Installez Atom en suivant les instructions propres à votre système d'exploitation.
+1. Allez sur le site d'Atom : https://atom.io ;
+2. Téléchargez Atom (environ 200Mo) ;
+3. Installez Atom en suivant les instructions propres à votre système d'exploitation ;
 4. Enjoy ! :confetti_ball:
 
 ## Installer des packages
 
-Tout l'intérêt d'Atom réside dans sa modularité. Il existe des milliers de packages que vous pouvez installer pour personnaliser l'éditeur et le rendre encore plus agréable à utiliser. Voici comment procéder pour installer un package :
+Tout l'intérêt d'Atom réside dans sa modularité ! Il existe des milliers de packages que vous pouvez installer pour personnaliser l'éditeur et le rendre encore plus agréable à utiliser. Voici comment procéder pour installer un package :
 
-1. Ouvrez le panneau de préférences (`Cmd + ,` sur macOS)
-2. Allez dans l'onglet "Install"
-3. Recherchez un package grâce à la barre de recherche
+1. Ouvrez le panneau de préférences (`Cmd + ,` sur macOS) ;
+2. Allez dans l'onglet "Install" ;
+3. Recherchez un package grâce à la barre de recherche ;
 4. Installez le package qui vous intéresse.
 
 Les thèmes s'installent aussi via cet onglet "Install".
 
-Atom vous renseigne le nombre de fois qu'un package ou un thème a été installé. Même si c'est discutable, c'est souvent un indicateur de la qualité du package.
+Atom vous renseigne le nombre de fois qu'un package ou un thème a été installé. Bien que ce soit discutable, c'est souvent un indicateur de la qualité du package.
 
 Vous retrouvez les packages et les thèmes installés dans les onglets correspondants du panneau de préférences.
 
@@ -45,7 +45,7 @@ Bonne nouvelle : Atom prend déjà tout en charge ! 😄 Atom inclut par défaut
 
 ![Aperçu Git Diff](media/git-diff-preview.png)
 
-Sur cet exemple, le fichier `collections.lua` a été modifié, il apparaît donc en orange dans la `tree-view` ainsi que ses répertoires parents. Les lignes 64 à 77 ont été ajoutées, la gouttière est donc verte à cet endroit. Les lignes 79 et 80 ont été modifiées, la gouttière est donc orange à cet endroit.
+Sur cet exemple, le fichier `collections.lua` a été modifié, il apparaît donc en orange dans la `tree-view` ainsi que ses répertoires parents (ici les dossiers `rope` et `src`). Les lignes 64 à 77 ont été ajoutées, la gouttière est donc verte à cet endroit. De même, les lignes 79 et 80 ont été modifiées, la gouttière est donc orange à cet endroit. Lorsqu'une ligne a été modifiée, un petit trait rouge apparaît dans la gouttière.
 
 ## Quelques packages utiles
 
