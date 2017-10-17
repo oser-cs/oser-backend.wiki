@@ -15,3 +15,5 @@ Note : ce Wiki est bien sûr encore en construction !
 [Git (gestion de version)](Git)
 
 [Installer un éditeur de texte](Installer-un-éditeur-de-texte)
+
+[Outils de développement pour Python](Outils-de-développement-pour-Python)
