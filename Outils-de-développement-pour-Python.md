@@ -150,19 +150,19 @@ ModuleNotFoundError: No module named 'numpy'
 
 [IPython](https://ipython.org) signifie "Interactive Python". Vous connaissez l'interpréteur Python classique ? IPython le rend 100x mieux. Je ne peux pas vous expliquer toutes les fonctionnalités qu'IPython ajoute à l'interpréteur classique, je vous renvoie pour cela à la documentation officielle, mais en voici quelques unes :
 
-- Ajout de couleurs à l'interpréteur -- extrêmement pratique !
+- Ajout de couleurs à l'interpréteur — extrêmement pratique !
 
 ![Couleurs dans IPython](media/ipython-colors.png)
 
-- Autocomplétions à tout va (variables, imports...) avec Tab et les flèches haut/bas -- extrêmement pratique !
+- Autocomplétions à tout va (variables, imports...) avec Tab et les flèches haut/bas — extrêmement pratique !
 
 ![Autocomplétions dans IPython](media/ipython-autocomplete.png)
 
-- Appel à la documentation en ajoutant `?` derrière un objet -- extrêmement pratique !
+- Appel à la documentation en ajoutant `?` derrière un objet — extrêmement pratique !
 
 ![Documentation avec "?" dans IPython](media/ipython-help.png)
 
-- Utilisation des outils de ligne de commande comme `ls` ou `cd` directement dans IPython -- extrêmement pratique !
+- Utilisation des outils de ligne de commande comme `ls` ou `cd` directement dans IPython — extrêmement pratique !
 
 ![Exécutables de ligne de commande avec IPython](media/ipython-shellbin.png)
 
