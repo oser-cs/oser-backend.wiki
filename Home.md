@@ -2,6 +2,8 @@
 
 Vous trouverez ici les ressources vous permettant de participer au développement du site web d'OSER.
 
+Note : ce Wiki est bien sûr encore en construction !
+
 # Pages
 
 [Accueil](Home)
