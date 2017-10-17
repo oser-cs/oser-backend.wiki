@@ -50,7 +50,7 @@ Si vous utilisez la version 3.4+ de Python, bonne nouvelle : Pip est déjà inst
 
 Pour les versions ≤ 3.3, il vous faut l'installer vous-mêmes. Le processus d'installation n'a rien de compliqué et vous le trouverez dans [la documentation officielle de Pip](https://pip.pypa.io/en/stable/installing/), que vous pouvez d'ailleurs consulter pour avoir plus d'informations sur Pip et ses usages. 😉
 
-⚠️ **Attention :** sur certains OS, `pip` est réservé à la version de Pip pour Python 2.x. C'est le cas de macOS notamment. Il se peut que vous deviez utiliser `pip3` et non `pip`. On utilisera cependant `pip` dans le reste de cette page.
+⚠️ **Attention :** sur certains OS, le nom d'exécutable `pip` est réservé à la version de Pip pour Python 2.x. C'est le cas de macOS notamment. Il se peut que vous deviez utiliser `pip3` et non `pip`.
 
 ### Usage de Pip
 
