@@ -4,9 +4,9 @@ Vous voulez programmer en Python ? Merveilleux ! Vous vous êtes peut-être déj
 
 ## Table des matières
 
-- [Gérer ses packages avec Pip](#gérer-ses-packages-avec-Pip)
-- [Les environnements virtuels avec VirtualEnv](#les-environnements-virtuels-avec-VirtualEnv)
-- [En mode interactif avec IPython](#en-mode-interactif-avec-IPython)
+- [Gérer ses packages avec Pip](#gérer-ses-packages-avec-pip)
+- [Les environnements virtuels avec VirtualEnv](#les-environnements-virtuels-avec-virtualenv)
+- [En mode interactif avec IPython](#en-mode-interactif-avec-ipython)
 
 ## Gérer ses packages avec Pip
 
