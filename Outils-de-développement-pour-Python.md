@@ -14,7 +14,7 @@ Vous voulez programmer en Python ? Merveilleux ! Vous vous êtes peut-être déj
 
 ### Pip, qu'est-ce que c'est ?
 
-Vous le savez, Python bénéficie d'une communauté très dynamique. [PyPI](https://pypi.python.org/pypi), le *Python Package Index*, est l'endroit où les développeurs du monde entier peuvent publier des packages pour qu'ils soient utilisés par d'autres personnes. Il y a aujourd'hui prêt de 120 000 packages publiés sur PyPI ! 😮 
+Vous le savez, Python bénéficie d'une communauté très dynamique. [PyPI](https://pypi.python.org/pypi), le *Python Package Index*, est l'endroit où les développeurs du monde entier peuvent publier des packages pour qu'ils soient utilisés par d'autres personnes. Il y a aujourd'hui près de 120 000 packages publiés sur PyPI ! 😮 
 
 [Pip](https://pip.pypa.io/en/stable/) est un gestionnaire de dépendances (pour ne pas dire LE gestionnaire de dépendances) pour Python. Avec Pip :
 
