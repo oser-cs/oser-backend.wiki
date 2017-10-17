@@ -4,9 +4,9 @@ Vous voulez programmer en Python ? Merveilleux ! Vous vous êtes peut-être déj
 
 ## Table des matières
 
-- [Gérer ses packages avec Pip](Gérer-ses-packages-avec-Pip)
-- [Les environnements virtuels avec VirtualEnv](Les-environnements-virtuels-avec-VirtualEnv)
-- [En mode interactif avec IPython](En-mode-interactif-avec-IPython)
+- [Gérer ses packages avec Pip](#Gérer-ses-packages-avec-Pip)
+- [Les environnements virtuels avec VirtualEnv](#Les-environnements-virtuels-avec-VirtualEnv)
+- [En mode interactif avec IPython](#En-mode-interactif-avec-IPython)
 
 ## Gérer ses packages avec Pip
 
@@ -88,7 +88,7 @@ Pour plus d'informations sur VirtualEnv, n'hésitez pas à aller voir [la docume
 
 ### Installer VirtualEnv
 
-Maintenant que vous avez [installé Pip](Installer-Pip), cela se fait en un tour de mains :
+Maintenant que vous avez [installé Pip](#Installer-Pip), cela se fait en un tour de mains :
 
 ```
 $ pip install virtualenv
