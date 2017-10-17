@@ -2,6 +2,8 @@ Vous voulez programmer en Python ? Merveilleux ! Vous vous êtes peut-être déj
 
 > 🆘 Si vous êtes à l'aise avec ces outils sur Windows, un peu d'aide ne serait pas de refus pour expliquer comment les installer/utiliser avec la ligne de commande Windows.
 
+> Si vous voulez en lire plus sur le sujet, je vous recommande [The Hitchhiker's Guide to Python](http://docs.python-guide.org/en/latest/). Ce guide traite énormément de sujets liés à la fois directement et indirectement à Python, et on y apprend plein de choses très intéressantes !
+
 ## Table des matières
 
 - [Gérer ses packages avec Pip](#gérer-ses-packages-avec-pip)
@@ -12,9 +14,9 @@ Vous voulez programmer en Python ? Merveilleux ! Vous vous êtes peut-être déj
 
 ### Pip, qu'est-ce que c'est ?
 
-Vous le savez, Python bénéficie d'une communauté très dynamique. PyPI, le *Python Package Index*, est l'endroit où les développeurs du monde entier peuvent publier des packages pour qu'ils soient utilisés par d'autres personnes. Il y a aujourd'hui prêt de 120 000 packages publiés sur PyPI ! 😮 
+Vous le savez, Python bénéficie d'une communauté très dynamique. [PyPI](https://pypi.python.org/pypi), le *Python Package Index*, est l'endroit où les développeurs du monde entier peuvent publier des packages pour qu'ils soient utilisés par d'autres personnes. Il y a aujourd'hui prêt de 120 000 packages publiés sur PyPI ! 😮 
 
-Pip est un gestionnaire de dépendances (pour ne pas dire LE gestionnaire de dépendances) pour Python. Avec Pip :
+[Pip](https://pip.pypa.io/en/stable/) est un gestionnaire de dépendances (pour ne pas dire LE gestionnaire de dépendances) pour Python. Avec Pip :
 
 - vous installez des packages disponibles sur PyPI avec la ligne de commande ;
 - la gestion des dépendances (packages nécessaires au fonctionnement d'autres packages) est grandement simplifiée.
@@ -80,7 +82,7 @@ flake8==3.4.1
 
 ## Les environnements virtuels avec VirtualEnv
 
-VirtualEnv est un outil qui vous permet de créer des environnements Python isolés. VirtualEnv vous permet de créer un dossier unique où sont regroupés à la fois une distribution de Python (par exemple Python 3.6) et des packages installés dans cet environnement.
+[VirtualEnv](https://virtualenv.pypa.io/en/stable/) est un outil qui vous permet de créer des environnements Python isolés. VirtualEnv vous permet de créer un dossier unique où sont regroupés à la fois une distribution de Python (par exemple Python 3.6) et des packages installés dans cet environnement.
 
 Cela peut paraître farfelu, mais l'idée est en fait toute simple. Lorsque vous travaillez sur différents projets, il arrive très souvent que ceux-ci nécessitent certains packages et dans certaines versions, qui peuvent être différentes. Si un projet A nécessite un package P en version X et le projet B nécessite P en version Y, vous voyez bien qu'il y a un problème à installer P "globalement" sur votre ordinateur, car vous ne pouvez installer qu'une seule version à la fois ! Vous avez besoin donc d'**isoler** l'environnement des projets A et B, et c'est là que des outils comme VirtualEnv interviennent.
 
@@ -142,4 +144,30 @@ mon-projet $ python -c 'import numpy; print(numpy.__version__)'
 Traceback (most recent call last):
   File "<string>", line 1, in <module>
 ModuleNotFoundError: No module named 'numpy'
-$
+```
+
+## En mode interactif avec IPython
+
+[IPython](https://ipython.org) signifie "Interactive Python". Vous connaissez l'interpréteur Python classique ? IPython le rend 100x mieux. Je ne peux pas vous expliquer toutes les fonctionnalités qu'IPython ajoute à l'interpréteur classique, je vous renvoie pour cela à la documentation officielle, mais en voici quelques unes :
+
+- Ajout de couleurs à l'interpréteur -- extrêmement pratique !
+
+[Couleurs dans IPython](media/ipython-colors.png)
+
+- Autocomplétions à tout va (variables, imports...) avec Tab et les flèches haut/bas -- extrêmement pratique !
+
+[Autocomplétions dans IPython](media/ipython-autocomplete.png)
+
+- Appel à la documentation en ajoutant `?` derrière un objet -- extrêmement pratique !
+
+[Documentation avec "?" dans IPython](media/ipython-help.png)
+
+- Utilisation des outils de ligne de commande comme `ls` ou `cd` directement dans IPython -- extrêmement pratique !
+
+[Exécutables de ligne de commande avec IPython](media/ipython-shellbins.png)
+
+- Et bien d'autres choses !
+
+Bref : IPython c'est *extrêmement pratique*. 😁
+
+Si vous voulez en découvrir encore plus sur le Python interactif, jetez un œil à [Jupyter](https://jupyter.readthedocs.io/en/latest/) et ses notebooks.
