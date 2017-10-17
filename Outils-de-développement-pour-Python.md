@@ -2,7 +2,7 @@ Vous voulez programmer en Python ? Merveilleux ! Vous vous êtes peut-être déj
 
 > 🆘 Si vous êtes à l'aise avec ces outils sur Windows, un peu d'aide ne serait pas de refus pour expliquer comment les installer/utiliser avec la ligne de commande Windows.
 
-> Si vous voulez en lire plus sur le sujet, je vous recommande [The Hitchhiker's Guide to Python](http://docs.python-guide.org/en/latest/). Ce guide traite énormément de sujets liés à la fois directement et indirectement à Python, et on y apprend plein de choses très intéressantes !
+> 💡 Si vous voulez en lire plus sur le sujet, je vous recommande vivement [The Hitchhiker's Guide to Python](http://docs.python-guide.org/en/latest/). C'est une sorte de guide qui traite d'énormément de sujets, liés à la fois directement et indirectement à Python : la structure d'un projet, le *code style*, la documentation, les tests, les frameworks et packages utiles classés par scénario d'utilisation, etc...
 
 ## Table des matières
 
@@ -46,9 +46,9 @@ Et voilà, le tour est joué !
 
 ### Installer Pip
 
-Si vous utilisez la version 3.4+ de Python, bonne nouvelle : Pip est déjà installé ! :tada:
+Si vous utilisez la version 3.4+ de Python, bonne nouvelle : Pip est déjà installé ! 🎉 
 
-Pour les versions ≤ 3.3, il vous faut l'installer "manuellement". Le processus d'installation n'a rien de compliqué et vous le trouverez dans [la documentation officielle de Pip](https://pip.pypa.io/en/stable/installing/).
+Pour les versions ≤ 3.3, il vous faut l'installer vous-mêmes. Le processus d'installation n'a rien de compliqué et vous le trouverez dans [la documentation officielle de Pip](https://pip.pypa.io/en/stable/installing/), que vous pouvez d'ailleurs consulter pour avoir plus d'informations sur Pip et ses usages. 😉
 
 ⚠️ **Attention :** sur certains OS, `pip` est réservé à la version de Pip pour Python 2.x. C'est le cas de macOS notamment. Il se peut que vous deviez utiliser `pip3` et non `pip`. On utilisera cependant `pip` dans le reste de cette page.
 
