@@ -152,19 +152,19 @@ ModuleNotFoundError: No module named 'numpy'
 
 - Ajout de couleurs à l'interpréteur -- extrêmement pratique !
 
-[Couleurs dans IPython](media/ipython-colors.png)
+![Couleurs dans IPython](media/ipython-colors.png)
 
 - Autocomplétions à tout va (variables, imports...) avec Tab et les flèches haut/bas -- extrêmement pratique !
 
-[Autocomplétions dans IPython](media/ipython-autocomplete.png)
+![Autocomplétions dans IPython](media/ipython-autocomplete.png)
 
 - Appel à la documentation en ajoutant `?` derrière un objet -- extrêmement pratique !
 
-[Documentation avec "?" dans IPython](media/ipython-help.png)
+![Documentation avec "?" dans IPython](media/ipython-help.png)
 
 - Utilisation des outils de ligne de commande comme `ls` ou `cd` directement dans IPython -- extrêmement pratique !
 
-[Exécutables de ligne de commande avec IPython](media/ipython-shellbins.png)
+![Exécutables de ligne de commande avec IPython](media/ipython-shellbins.png)
 
 - Et bien d'autres choses !
 
