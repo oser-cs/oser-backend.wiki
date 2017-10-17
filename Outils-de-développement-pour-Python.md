@@ -164,7 +164,7 @@ ModuleNotFoundError: No module named 'numpy'
 
 - Utilisation des outils de ligne de commande comme `ls` ou `cd` directement dans IPython -- extrêmement pratique !
 
-![Exécutables de ligne de commande avec IPython](media/ipython-shellbins.png)
+![Exécutables de ligne de commande avec IPython](media/ipython-shellbin.png)
 
 - Et bien d'autres choses !
 
