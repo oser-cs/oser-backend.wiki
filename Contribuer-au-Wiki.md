@@ -13,6 +13,8 @@ Markdown est un langage de balisage léger, très utilisé pour la rédaction de
 
 Si vous ne connaissez pas Markdown ou avez besoin de vous rafraîchir la mémoire, jetez un oeil au [guide de GitHub sur Markdown](https://guides.github.com/features/mastering-markdown/) qui vous explique les bases de Markdown en 3 minutes chrono !
 
+> Si vous avez [installé Atom](Installer-un-éditeur-de-texte), Atom vous permet d'éditer et de visualiser des documents Markdown avec [`markdown-preview`](https://atom.io/packages/markdown-preview).
+
 ## Modifier les pages du Wiki
 
 ### Par GitHub.com
