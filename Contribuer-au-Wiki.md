@@ -68,3 +68,5 @@ Par exemple, si vous souhaitez ajouter une image `oiseau.png`, ajoutez l'image a
 ```
 
 C'est vraiment tout simple, en fait ! :wink:
+
+> Il vous faudra bien sûr faire un `git commit` puis `git push` pour que les modifications apparaissent sur le Wiki du site (qui est basé sur le dépôt distant).
