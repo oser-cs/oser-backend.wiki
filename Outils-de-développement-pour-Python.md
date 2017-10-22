@@ -1,4 +1,4 @@
-Vous voulez programmer en Python ? Merveilleux ! Vous vous êtes peut-être déjà munis d'un [éditeur de texte](Installer-un-éditeur-de-texte) multi-fonctions, et vous pensez prêts à relever tous les défis. Laissez-moi vous présenter quelques autres composantes de la boîte à outils du développeur Python moderne.
+Vous voulez programmer en Python ? Merveilleux ! Vous vous êtes peut-être déjà munis d'un [éditeur de texte](Installer-un-éditeur-de-texte-(Atom)) multi-fonctions, et vous pensez prêts à relever tous les défis. Laissez-moi vous présenter quelques autres composantes de la boîte à outils du développeur Python moderne.
 
 > 🆘 Cette page a été rédigée par un habitué d'Unix (Linux, macOS). Si vous utilisez ces outils sous Windows et que vous remarquez des différences dans les instructions à suivre par rapport à Unix, n'hésitez pas à apporter votre contribution !
 
