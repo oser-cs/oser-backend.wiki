@@ -1,6 +1,10 @@
-Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un éditeur de texte. Oubliez Notepad ou TextEdit et laissez-moi vous présenter mon éditeur préféré : [Atom](https://atom.io) !
+Vous voulez programmer ? Excellente nouvelle ! Pour ça, il va vous falloir un environnement de développement. En la matière, deux grandes options s'offrent à vous :
+- Les IDE (*Integrated Development Environment*) : tels le célèbre Eclipse ou le pythonique PyCharm, ces logiciels regroupent en un même endroit un éditeur de code source, un debugger et d'autres outils ;
+- Les éditeurs de texte.
 
-> Il existe pléthore d'éditeurs de texte tels que Notepad++ (Windows), TextWrangler (macOS), Sublime Text (multi-plateforme)... On conseille Atom parce que c'est un éditeur agréable à utiliser, open source, extrêmement flexible et avec une très bonne communauté. Mais vous êtes libre de choisir et de développer votre *workflow* comme bon vous semble !
+Contrairement à ce que l'on pourrait penser, les éditeurs de texte peuvent tout-à-fait rivaliser avec les IDE en tant qu'environnements de développement. Si vous choisissez cette option, oubliez Notepad ou TextEdit et laissez-moi vous présenter un éditeur qui fait fureur : [Atom](https://atom.io) !
+
+> Il existe pléthore d'éditeurs de texte tels que Notepad++ (Windows), TextWrangler (macOS), Sublime Text (multi-plateforme)... On évoque ici Atom parce que c'est un éditeur open source, extrêmement flexible et avec une très bonne communauté. Vous êtes bien sûr libres de choisir et de développer votre *workflow* comme bon vous semble !
 
 ## Table des matières
 
