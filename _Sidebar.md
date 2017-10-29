@@ -11,3 +11,7 @@
 [Installer un éditeur de texte](Installer-un-éditeur-de-texte-(Atom))
 
 [Outils de développement pour Python](Outils-de-développement-pour-Python)
+
+[Petit topo sur les API REST](https://github.com/oser-cs/oser-website/wiki/Petit-topo-sur-les-API-REST)
+
+[Créer une API REST avec le Django REST Framework](Créer-une-API-REST-avec-le-Django-REST-Framework)
