@@ -18,7 +18,7 @@ Autrement dit, une API fournit un ensemble de services et nous dit comment on le
 
 En équation : **API = ⚙️ + 📖**
 
-Dans le domaine du web, le terme API désigne plus spécifiquement les services qu'un client peut utiliser pour interagir avec une autre application.
+Dans le domaine du web, le terme API désigne plus spécifiquement les services qu'un client (votre navigateur, par exemple) peut utiliser pour interagir avec une autre application.
 
 Il existe toutes sortes d'API. Par exemple :
 
