@@ -1,14 +1,11 @@
-> Ce post est inspiré de [cet article de juanwolf.fr](https://blog.juanwolf.fr/programmation/creer-api-rest-django-rest-framework).
-
 # Table des matières
 
-- Qu'est-ce qu'une API REST ?
-- Le Django REST Framework
-- Génération de documentation
+- Qu'est-ce qu'une API ?
+- Les spécificités des API REST
+- Concrètement, à quoi ça ressemble une API REST ?
+- Conclusion
 
-# Qu'est-ce qu'une API REST ?
-
-## Qu'est-ce qu'un API ?
+# Qu'est-ce qu'un API ?
 
 Commençons par la base : une API, késako ? Wikipedia nous dit :
 
@@ -27,7 +24,7 @@ Il existe toutes sortes d'API. Par exemple :
 - L'API d'authentification de ViaRézo qui permet d'authentifier des visiteurs par leur compte ViaRézo !
 - Etc...
 
-## Les spécificités des API REST
+# Les spécificités des API REST
 
 Une API REST est une API qui permet d'accéder aux ressources d'une application. Concrètement, elle vous permet de questionner la base de données via une simple requête HTTP et de récupérer les données dans un format conventionnel (le plus souvent JSON ou XML).
 
@@ -44,7 +41,7 @@ Les API REST informent donc le service web de l'opération demandée grâce à l
 
 Enfin, parce qu'elles utilisent des standards du web (le protocole HTTP, JSON, XML...), les API REST sont extrêmement flexibles et servent en fait de "colle" entre des services web qui veulent échanger des données.
 
-## Concrètement, à quoi ça ressemble une API REST ?
+# Concrètement, à quoi ça ressemble une API REST ?
 
 Concrètement, une API REST fournit des *endpoints*, ou points d'entrées, d'où on peut interagir avec le service web. Pour faire simple, on peut considérer qu'**un point d'entrée est entièrement déterminé par son URL et la méthode HTTP employée.**
 
@@ -69,5 +66,13 @@ Ainsi, pour récupérer les données du tutoré correspondant à `id = 1`, on po
     ...
 }
 ```
+
+Si la requête est faite depuis un navigateur web via du code Javascript, on peut alors utiliser l'objet JSON obtenu pour, par exemple, effectuer le rendu de la page contenant les informations du lycéen.
+
+# Conclusion
+
+On s'aperçoit donc qu'en résumé, le grand avantage des API REST est de totalement découpler les services *backend* (tout ce qui a trait à la gestion de la BDD) et les services *frontend* (tout ce qui attrait au rendu des données sur le navigateur).
+
+Si vous vous demandiez encore pourquoi tout ceci nous intéresse : une API REST pour le site OSER va nous permettre de faire communiquer le backend (construit avec Django) et le frontend (construit avec JS/React) 🎉 !
 
 Si vous voulez en savoir plus sur l'architecture REST, jetez un œil à [cet article](https://www.ibm.com/developerworks/library/ws-restful/index.html).
