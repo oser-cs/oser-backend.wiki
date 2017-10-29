@@ -69,3 +69,5 @@ Ainsi, pour récupérer les données du tutoré correspondant à `id = 1`, on po
     ...
 }
 ```
+
+Si vous voulez en savoir plus sur l'architecture REST, jetez un œil à [cet article](https://www.ibm.com/developerworks/library/ws-restful/index.html).
