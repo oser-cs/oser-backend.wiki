@@ -32,7 +32,7 @@ ModuleNotFoundError: No module named 'numpy'
 
 Mince ! NumPy n'est pas encore installé ! Avec Pip, vous pouvez l'installez très facilement :
 
-```
+```bash
 $ pip install numpy
 ```
 
@@ -58,7 +58,7 @@ Pour les versions ≤ 3.3, il vous faut l'installer vous-mêmes. Le processus d'
 
 Cela se fait avec la commande `$ pip install <package-name>`. Vous pouvez donner plusieurs noms de packages pour en installer plusieurs en même temps.
 
-```
+```bash
 $ pip install django
 $ pip install numpy matplotlib scipy
 ```
@@ -67,7 +67,7 @@ $ pip install numpy matplotlib scipy
 
 Vous pouvez obtenir la liste des packages installés sur votre machine à l'aide de la commande `freeze` :
 
-```
+```bash
 $ pip freeze
 autopep8==1.2.4
 beautifulsoup4==4.6.0
@@ -92,55 +92,59 @@ Pour plus d'informations sur VirtualEnv, n'hésitez pas à aller voir [la docume
 
 Maintenant que vous avez [installé Pip](#installer-Pip), cela se fait en un tour de mains :
 
-```
+```bash
 $ pip install virtualenv
 ```
 
 Tada ! Vous devriez maintenant avoir à disposition en ligne de commande un exécutable `virtualenv`. Vérifiez-le de cette façon : 
 
-```
+```bash
 $ virtualenv --version
 15.1.0
 ```
 
 ### Usage de VirtualEnv
 
+### Création d'un environnement virtuel
+
 L'usage basique de VirtualEnv est le suivant : placez-vous dans un répertoire où vous souhaitez installer l'environnement virtuel (ici nous nous situons dans un dossier `mon-projet`), et saisissez :
 
-```
+```bash
 mon-projet $ virtualenv env
 ```
 
 Cela créera un environnement virtuel appelé `env` (vous pouvez l'appeler comme vous voulez). Vous devriez voir quelques lignes de log vous indiquant que VirtualEnv installe une distribution de Python et quelques packages de base (normalement `setuptools`, `wheels` et... `pip` !).
 
-Note : Par défaut, VirtualEnv installe la version de Python la plus récente. Vous pouvez spécifier la version de Python à utiliser pour l'environnement virtuel avec le paramètre `-p`. Par exemple :
+Note : Par défaut, VirtualEnv installe la version de Python la plus récente qu'il trouve sur votre ordinateur. Vous pouvez spécifier la version de Python à utiliser pour l'environnement virtuel avec le paramètre `-p`. Par exemple :
 
-```
+```bash
 mon-projet $ virtualenv env -p python3.4
 ```
 
+#### Entrer dans un environnement virtuel
+
 Pour entrer dans l'environnement virtuel, il faut **l'activer**. Sur les systèmes Unix (macOS, Linux), cela se fait comme ci-dessous. Une fois l'environnement activé, le nom de l'environnement apparaît entre parenthèses au début de la ligne de commande :
 
-```
+```bash
 mon-projet $ source env/bin/activate
-(env) mon-projet $  // l'environnement est activé
+(env) mon-projet $  # l'environnement est activé
 ```
 
-Pour sortir de l'environnement virtuel, utilisez `deactivate` :
+Pour sortir de l'environnement virtuel, utilisez la commande `deactivate` :
 
-```
+```bash
 (env) mon-projet $ deactivate
-mon-projet $  // nous sommes sortis de l'environnement virtuel
+mon-projet $  # nous sommes sortis de l'environnement virtuel
 ```
 
 Lorsque l'environnement est actif, vous avez accès aux Python et Pip de l'environnement par les exécutables `python` et `pip`. Vous pouvez installer des packages avec Pip comme vous le feriez au niveau global, sauf que ceux-ci seront uniquement installés dans l'environnement virtuel ! La preuve, en supposant que NumPy n'est pas installé au niveau global :
 
-```
+```bash
 (env) mon-projet $ pip install numpy
 (env) mon-projet $ python -c 'import numpy; print(numpy.__version__)'  # -c permet d'exécuter un script écrit directement en ligne de commande
 1.11.3
 (env) mon-projet $ deactivate
-mon-projet $ python -c 'import numpy; print(numpy.__version__)'
+mon-projet $ python -c 'import numpy'
 Traceback (most recent call last):
   File "<string>", line 1, in <module>
 ModuleNotFoundError: No module named 'numpy'
