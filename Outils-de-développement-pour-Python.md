@@ -24,7 +24,7 @@ Vous le savez, Python bénéficie d'une communauté très dynamique. [PyPI](http
 Prenez un exemple : imaginons que vous vouliez utiliser NumPy pour faire quelques calculs matriciels. Vous lancez un interpréteur Python et importez NumPy :
 
 ```python
-$ python
+$ python3
 >>> import numpy
 Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
