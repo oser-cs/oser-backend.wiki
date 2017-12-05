@@ -23,7 +23,7 @@ Vous le savez, Python bénéficie d'une communauté très dynamique. [PyPI](http
 
 Prenez un exemple : imaginons que vous vouliez utiliser NumPy pour faire quelques calculs matriciels. Vous lancez un interpréteur Python et importez NumPy :
 
-```python
+```
 $ python3
 >>> import numpy
 Traceback (most recent call last):
@@ -39,7 +39,7 @@ $ pip install numpy
 
 Et voilà, le tour est joué !
 
-```python
+```
 $ python3
 >>> import numpy
 >>> numpy.__version__
