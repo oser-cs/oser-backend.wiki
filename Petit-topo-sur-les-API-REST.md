@@ -5,7 +5,7 @@
 - Concrètement, à quoi ça ressemble une API REST ?
 - Conclusion
 
-# Qu'est-ce qu'un API ?
+# Qu'est-ce qu'une API ?
 
 Commençons par la base : une API, késako ? Wikipedia nous dit :
 
